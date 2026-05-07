@@ -1,0 +1,38 @@
+<Project>
+
+  <!--
+    Solution-wide MSBuild settings applied to every project automatically.
+    Keeps individual .csproj files lean and consistent.
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!--
+      CS1591: Missing XML doc - too noisy for starter scaffold
+      CA1014: CLSCompliant attribute - not relevant for application code
+      CA2007: ConfigureAwait - not needed in ASP.NET Core
+      CA1707: Underscores in identifiers - tests use Method_Should_Behavior naming
+    -->
+    <NoWarn>$(NoWarn);CS1591;CA1014;CA2007;CA1707</NoWarn>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Assembly metadata">
+    <Company>Acme Corporation</Company>
+    <Product>WebApi</Product>
+    <Authors>Acme Engineering</Authors>
+    <Copyright>Copyright (c) Acme Corporation. All rights reserved.</Copyright>
+    <NeutralLanguage>en-US</NeutralLanguage>
+  </PropertyGroup>
+
+</Project>

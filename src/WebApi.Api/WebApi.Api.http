@@ -1,0 +1,18 @@
+@WebApi.Api_HostAddress = http://localhost:5000
+
+### Health
+GET {{WebApi.Api_HostAddress}}/health
+
+### List products (page 1)
+GET {{WebApi.Api_HostAddress}}/api/v1/products?pageNumber=1&pageSize=20
+
+### Create product
+POST {{WebApi.Api_HostAddress}}/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Demo Widget",
+  "description": "Created via .http client",
+  "priceAmount": 12.34,
+  "priceCurrency": "USD"
+}

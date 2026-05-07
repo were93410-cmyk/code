@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>WebApi.Domain</RootNamespace>
+    <AssemblyName>WebApi.Domain</AssemblyName>
+    <Description>Domain layer: enterprise entities, value objects, domain events, and business invariants. Has no dependencies on outer layers.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WebApi.Application" />
+    <InternalsVisibleTo Include="WebApi.Domain.UnitTests" />
+  </ItemGroup>
+
+</Project>

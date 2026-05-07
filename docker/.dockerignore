@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/.vs
+**/.idea
+**/.vscode
+**/.git
+**/.github
+**/node_modules
+**/TestResults
+**/coverage
+**/*.user
+**/*.suo
+**/.DS_Store
